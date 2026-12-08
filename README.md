@@ -7,8 +7,13 @@
 
 SRE patterns for **Elasticsearch / OpenSearch**: ILM/ISM, shard strategy, snapshot restore, rolling upgrades, hot-warm-cold.
 
+## 2027 update
+
+Search is now the retrieval layer for AI systems, and the cluster carries embeddings next to text. See [docs/2027-update.md](docs/2027-update.md) for hybrid BM25 plus vector search, index design for RAG, lifecycle and cost changes for embedding-heavy indices, retrieval quality observability, and tenant isolation.
+
 ## Contents
 
+- `docs/2027-update.md`
 - `docs/SHARD_STRATEGY.md`
 - `docs/ILM_ISM.md`
 - `docs/SNAPSHOT_RESTORE.md`
